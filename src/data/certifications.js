@@ -33,7 +33,7 @@ export const certifications = [
     id: 'master-certificate-data-science',
     name: 'Master Certificate in Data Science',
     issuer: 'Livewire, Coimbatore',
-    category: 'Data Science & ML',
+    category: 'Data Science',
     year: null,
     credentialId: null,
     credentialUrl: null,
@@ -48,6 +48,16 @@ export const certifications = [
     issuer: 'NPTEL / IIT Kharagpur',
     category: 'Java & Software Development',
     year: null,
+    credentialId: null,
+    credentialUrl: null,
+  },
+
+  {
+    id: 'masters-full-stack-java-ai',
+    name: "Master's in Full Stack Java with AI",
+    issuer: 'CareerLadder, Coimbatore',
+    category: 'Full Stack / Java / AI',
+    year: '2026',
     credentialId: null,
     credentialUrl: null,
   },
@@ -135,12 +145,8 @@ export const certifications = [
   },
 ]
 
-
 // ---------------------------------------------------------------------------
 // WORKSHOPS
-// ---------------------------------------------------------------------------
-// These are kept separate from certifications because they were identified
-// as workshops/training rather than standard professional certifications.
 // ---------------------------------------------------------------------------
 
 export const workshops = [
