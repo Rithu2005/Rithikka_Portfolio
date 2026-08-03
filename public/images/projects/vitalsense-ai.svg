@@ -1,0 +1,54 @@
+<svg viewBox="0 0 700 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="vs-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#12151C"/>
+      <stop offset="100%" stop-color="#0B0E14"/>
+    </linearGradient>
+    <radialGradient id="vs-glow" cx="20%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#4DD8C0" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#4DD8C0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="700" height="400" fill="url(#vs-bg)"/>
+  <rect width="700" height="400" fill="url(#vs-glow)"/>
+
+  <!-- ESP32 chip -->
+  <rect x="60" y="150" width="90" height="90" rx="6" fill="#171B24" stroke="#4DD8C0"/>
+  <g stroke="#4DD8C0" stroke-width="1.5">
+    <line x1="60" y1="165" x2="45" y2="165"/>
+    <line x1="60" y1="185" x2="45" y2="185"/>
+    <line x1="60" y1="205" x2="45" y2="205"/>
+    <line x1="60" y1="225" x2="45" y2="225"/>
+    <line x1="150" y1="165" x2="165" y2="165"/>
+    <line x1="150" y1="185" x2="165" y2="185"/>
+    <line x1="150" y1="205" x2="165" y2="205"/>
+    <line x1="150" y1="225" x2="165" y2="225"/>
+  </g>
+  <text x="105" y="200" fill="#4DD8C0" font-family="monospace" font-size="11" text-anchor="middle">ESP32</text>
+
+  <!-- heartbeat waveform -->
+  <path d="M190,195 L220,195 L235,160 L250,230 L265,195 L300,195 L315,175 L330,215 L345,195 L620,195"
+        fill="none" stroke="#E8B85C" stroke-width="2"/>
+
+  <!-- MQTT tag -->
+  <rect x="360" y="150" width="90" height="30" rx="15" fill="none" stroke="#7C89FF" stroke-dasharray="3 3"/>
+  <text x="405" y="170" fill="#7C89FF" font-family="monospace" font-size="10" text-anchor="middle">MQTT</text>
+
+  <!-- Spring Boot + AWS boxes -->
+  <rect x="480" y="240" width="120" height="50" rx="8" fill="#171B24" stroke="#2a3140"/>
+  <text x="540" y="262" fill="#E7E9EE" font-family="monospace" font-size="10" text-anchor="middle">Spring Boot</text>
+  <text x="540" y="277" fill="#666D7C" font-family="monospace" font-size="9" text-anchor="middle">API</text>
+
+  <rect x="480" y="60" width="120" height="50" rx="8" fill="#171B24" stroke="#2a3140"/>
+  <text x="540" y="82" fill="#E7E9EE" font-family="monospace" font-size="10" text-anchor="middle">AWS + Postgres</text>
+  <text x="540" y="97" fill="#666D7C" font-family="monospace" font-size="9" text-anchor="middle">storage</text>
+
+  <line x1="540" y1="180" x2="540" y2="110" stroke="#666D7C" stroke-width="1.2"/>
+  <line x1="540" y1="210" x2="540" y2="240" stroke="#666D7C" stroke-width="1.2"/>
+
+  <!-- TinyML badge -->
+  <circle cx="105" cy="270" r="3" fill="#4DD8C0"/>
+  <text x="105" y="300" fill="#666D7C" font-family="monospace" font-size="10" text-anchor="middle">TinyML on-device</text>
+
+  <text x="40" y="360" fill="#666D7C" font-family="monospace" font-size="12" letter-spacing="2">VITALSENSE AI — IOT / CLOUD</text>
+</svg>
